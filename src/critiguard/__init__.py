@@ -1,0 +1,1 @@
+"""CritiGuard AI. Original implementation."""
